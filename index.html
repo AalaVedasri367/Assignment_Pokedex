@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pokedex Lite — Upgraded</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/pokeball.svg" alt="logo" class="logo" />
+      <h1>Pokedex Lite</h1>
+    </div>
+    <div class="controls">
+      <input id="search" placeholder="Search Pokémon by name..." aria-label="Search Pokemon" />
+      <select id="typeFilter"><option value="">All types</option></select>
+      <button id="favoritesToggle" class="btn">Show Favorites</button>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <div id="status" class="status"></div>
+    <div id="list" class="grid"></div>
+    <div class="pagination">
+      <button id="prevBtn" class="btn">Previous</button>
+      <span id="pageInfo"></span>
+      <button id="nextBtn" class="btn">Next</button>
+    </div>
+  </main>
+
+  <!-- Loading Spinner -->
+  <div id="loader" class="loader hidden"></div>
+
+  <!-- Details modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">✖</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with PokéAPI • Demo app</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
